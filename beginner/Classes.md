@@ -4,7 +4,7 @@
 
 ## Anatomy of a class
 
-`__init__` sets state. Methods define behavior. `@property` computes derived values. `@override` (Python 3.12+, [[29 typing-3.14#@override]]) marks methods that override a parent. Dunder methods integrate with Python built-ins ([[14 Magic Methods]]).
+`__init__` sets state. Methods define behavior. `@property` computes derived values. `@override` (Python 3.12+, [[typing-3.14#@override]]) marks methods that override a parent. Dunder methods integrate with Python built-ins ([[Magic Methods]]).
 
 ```python
 from typing import override

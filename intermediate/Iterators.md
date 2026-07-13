@@ -4,7 +4,7 @@ The iterator protocol: `__iter__` returns an iterator, `__next__` produces value
 
 ## Class as its own iterator
 
-`__iter__` returns `self`. `-> Self` (Python 3.11+, [[29 typing-3.14#Self]]) is the correct return type. Single-pass — each instance can only be iterated once.
+`__iter__` returns `self`. `-> Self` (Python 3.11+, [[typing-3.14#Self]]) is the correct return type. Single-pass — each instance can only be iterated once.
 
 ```python
 from typing import Self

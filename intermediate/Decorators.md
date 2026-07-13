@@ -4,7 +4,7 @@ Functions that wrap other functions. Modify behavior without changing the origin
 
 ## Basic decorator
 
-`@decorator` is syntax sugar for `func = decorator(func)`. Decorators return closures — functions that capture `func` from the outer scope ([[17 Closures]]).
+`@decorator` is syntax sugar for `func = decorator(func)`. Decorators return closures — functions that capture `func` from the outer scope ([[Closures]]).
 
 ```python
 def announce(func):

@@ -37,7 +37,7 @@ people.sort(key=lambda p: p["age"])
 # Bob (25), Alice (30)
 ```
 
-Depends on [[04 Functions#Lambdas]]
+Depends on [[Functions#Lambdas]]
 ## Tuples
 
 Immutable, ordered, hashable. Use for fixed pairs and unpacking.

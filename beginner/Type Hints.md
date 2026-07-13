@@ -53,7 +53,7 @@ cfg: StackConfig = {"stage": "prod", "region": "ap-southeast-2", "log_retention_
 
 ## Protocol (structural subtyping)
 
-"Anything with these methods" — no inheritance needed. Uses `...` as a placeholder ([[32 ellipsis]]).
+"Anything with these methods" — no inheritance needed. Uses `...` as a placeholder ([[ellipsis]]).
 
 ```python
 from typing import Protocol
@@ -61,7 +61,7 @@ from typing import Protocol
 class Storable(Protocol):
     def to_dict(self) -> dict[str, object]: ...
 
-class Video:  # uses classes — see [[06 Classes]]
+class Video:  # uses classes — see [[Classes]]
     def __init__(self, id: str, title: str):
         self.id, self.title = id, title
     def to_dict(self) -> dict[str, object]:

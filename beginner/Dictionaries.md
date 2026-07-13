@@ -44,7 +44,7 @@ merged = defaults | overrides
 
 ## Dict unpacking as kwargs
 
-`**dict` expands key-value pairs into keyword arguments. See [[04 Functions#**kwargs and Unpacking]].
+`**dict` expands key-value pairs into keyword arguments. See [[Functions#**kwargs and Unpacking]].
 
 ```python
 def describe(region: str, stage: str, **extra):

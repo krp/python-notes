@@ -55,7 +55,7 @@ Always take the minimum of multiple runs. The minimum represents the best-case e
 
 ```python
 import time
-from contextlib import contextmanager  # see [[10 Context Managers]]
+from contextlib import contextmanager  # see [[Context Managers]]
 
 @contextmanager
 def timer(name: str = "block"):

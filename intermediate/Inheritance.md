@@ -4,7 +4,7 @@ Code reuse through parent-child class relationships. `super()`, Abstract Base Cl
 
 ## Basic inheritance
 
-A child inherits all methods from its parent. Override to specialize. `@override` (Python 3.12+, [[29 typing-3.14#@override]]) documents intent — the type checker warns if there's no parent method to override. A Dog IS an Animal — `isinstance(dog, Animal)` is `True`.
+A child inherits all methods from its parent. Override to specialize. `@override` (Python 3.12+, [[typing-3.14#@override]]) documents intent — the type checker warns if there's no parent method to override. A Dog IS an Animal — `isinstance(dog, Animal)` is `True`.
 
 ```python
 from typing import override

@@ -1,6 +1,6 @@
 # itertools
 
-Composable iterator tools. The building blocks for generator pipelines ([[12 Generators]]). Pure functions, lazy evaluation, memory O(1). Standard library.
+Composable iterator tools. The building blocks for generator pipelines ([[Generators]]). Pure functions, lazy evaluation, memory O(1). Standard library.
 
 ## Infinite iterators
 

@@ -27,7 +27,7 @@ print(t.elapsed)  # stored for later use
 
 ## Generator-based (`@contextmanager`)
 
-`yield` ([[12 Generators#yield]]) splits the function: before is setup, after is cleanup. From `contextlib`.
+`yield` ([[Generators#yield]]) splits the function: before is setup, after is cleanup. From `contextlib`.
 
 ```python
 from contextlib import contextmanager

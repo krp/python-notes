@@ -4,7 +4,7 @@ Higher-order functions. Pre-configure callables, add caching, preserve metadata.
 
 ## @wraps — preserve function metadata
 
-Decorators replace the wrapped function. `@wraps` copies `__name__`, `__doc__`, and `__module__` from the original. Always use it when writing decorators ([[09 Decorators]]).
+Decorators replace the wrapped function. `@wraps` copies `__name__`, `__doc__`, and `__module__` from the original. Always use it when writing decorators ([[Decorators]]).
 
 ```python
 from functools import wraps

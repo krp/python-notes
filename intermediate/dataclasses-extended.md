@@ -1,6 +1,6 @@
 # Dataclasses — Extended
 
-Beyond the basics. `field()`, `__post_init__`, `KW_ONLY`, `InitVar`. Builds on [[07 Dataclasses]].
+Beyond the basics. `field()`, `__post_init__`, `KW_ONLY`, `InitVar`. Builds on [[Dataclasses]].
 
 ## `field()` options
 

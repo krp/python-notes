@@ -41,7 +41,7 @@ def read_first_line(path: str) -> str | None:
 
 ## Custom exceptions
 
-Subclass `Exception`. Uses `super().__init__()` ([[08 Inheritance#super]]) and classes ([[06 Classes]]).
+Subclass `Exception`. Uses `super().__init__()` ([[Inheritance#super]]) and classes ([[Classes]]).
 
 ```python
 class ConfigError(Exception):
