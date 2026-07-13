@@ -1,0 +1,12 @@
+# Obsidian personal state — never share
+.obsidian/workspace.json
+.obsidian/graph.json
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor temp files
+*.swp
+*.swo
+*~
